@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>BeliCash - Gerenciamento Financeiro</title>
+    <link rel="icon" type="image/enc" href="icon.enc">
+</head>
+
+<body>
+    
+    <!-- Barra Lateral -->
+    <header class="sidebar">
+        <div class="logo">
+            <h1><a href="#inicio">BeliCash</a></h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#receitas_despesas">Transações</a></li>
+                <li><a href="#metas">Metas</a></li>
+            </ul>
+        </nav>
+
+        <div class="perfil">
+            <a href="login.html">Meu Perfil</a>
+        </div>
+    </header>
+
+    <!-- Wrapper para empurrar todo o resto para a direita -->
+    <div class="conteudo-pagina">
+        <main id="inicio">
+            <section class="boas-vindas">
+                <h2>Bem-vindo ao BeliCash!</h2>
+                <p>Organize sua vida financeira e tenha controle sobre suas receitas e despesas.</p>
+            </section>
+            
+        <section id="dashboard">
+
+            <h2>Visão Geral</h2>
+
+            <div class="resumo-financeiro">
+
+                <article class="card">
+
+                    <h3>Saldo Total</h3>
+                    <p>R$ 0,00</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Receitas</h3>
+                    <p>R$ 0,00</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Despesas</h3>
+                    <p>R$ 0,00</p>
+
+                </article>
+
+            </div>
+
+        </section>
+        
+        <!---Aqui embaixo tem as Receitas-->
+
+        <section id="receitas_despesas">
+
+            <h2>Gerencie todas as entradas e saídas de dinheiro.</h2>
+
+            <form>
+            
+            <div>
+                <label for="tipo-transacao">Tipo:</label>
+                <select id="tipo-transacao" required>
+                    <option value="">Selecione o tipo</option>
+                    <option value="receita">Receita (Entrada)</option>
+                    <option value="despesa">Despesa (Saída)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="nome-transacao">Descrição:</label>
+                <input type="text" id="nome-transacao" placeholder="Ex: Salário" required>
+            </div>
+
+            <div>
+                <label for="valor-transacao">Valor:</label>
+                <input type="number" id="valor-transacao" placeholder="R$ 0,00" required>
+            </div>
+
+            <div>
+                <label for="data-transacao">Data:</label>
+                <input type="date" id="data-transacao" required>
+            </div>
+
+            <div>
+                
+                <label for="categoria-transacao">Categoria:</label>
+                <select id="categoria-transacao" required >
+
+                    <option value="">Selecione uma categoria</option>
+                    <option value="alimentacao">Alimentação</option>
+                    <option value="moradia">Moradia</option>
+                    <option value="transporte">Transporte</option>
+                    <option value="educacao">Educação</option>
+                    <option value="lazer">Lazer</option>
+                    <option value="saude">Saúde</option>
+                    <option value="outros">Outros</option>
+
+                </select>
+            </div>
+
+                <button type="submit">Adicionar Transação</button>
+
+            </form>
+
+        </section>
+
+        <!---Aqui embaixo tem o Historico-->
+        
+        <section id="historico">
+
+            <h2>Histórico de Movimentações</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                          <th>Categoria</th>
+                            <th>Data</th>
+                            <th>Tipo</th>
+                          <th>Valor</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                <!---Aqui vai ser manipulado pelo JavaScript-->
+
+                </tbody>
+
+            </table>
+
+        </section>
+        
+        <!---Aqui embaixo tem as Metas Financeiras-->
+
+        <section id="metas">
+
+            <h2>Minhas Metas Financeiras</h2>
+            <p>Defina objetivos e acompanhe sua evolução.</p>
+
+            <form>
+
+            <div>
+                <label for="nome-meta">Nome da meta:</label>
+                <input type="text" id="nome-meta" placeholder="Ex: Comprar um computador" required>
+            </div>
+
+            <div>
+                <label for="valor-meta">Valor desejado:</label>
+                <input type="number" id="valor-meta" placeholder="R$ 0,00" required>
+            </div>
+
+            <div>
+                <label for="prazo-meta">Prazo:</label>
+                <input type="date" id="prazo-meta" required>
+            </div>
+
+                <button type="submit">Criar Meta</button>
+
+            </form>
+ 
+            <div class="lista-metas">
+
+            </div>
+
+        </section>
+
+        <section id="minhas-metas">
+
+            <h2>Minhas Metas</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome da meta</th>
+                          <th>Valor</th>
+                            <th>Prazo</th>
+                            <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                <!---Aqui vai ser manipulado pelo JavaScript-->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+        <!---Aqui embaixo é o rodapé-->
+
+    <footer>
+
+        <p>BeliCash &copy; 2026 - Todos os direitos reservados.</p>
+        <p>Organize seu dinheiro, planeje seu futuro.</p>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

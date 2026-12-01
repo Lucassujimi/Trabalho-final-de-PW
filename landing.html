@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belicash: controle de fluxo de caixa, planejamento de orçamento e acompanhamento de metas financeiras.">
+  <title>Belicash | Controle financeiro simples</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Bryan/landing.css">
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar__in">
+      <a href="#inicio" class="logo" aria-label="Belicash, ir para o início">Beli<span>Cash</span></a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#sobre" class="menu__btn">Sobre</a>
+        <a href="#servicos" class="menu__btn">Serviços</a>
+        <a href="login.html" class="btn btn--small menu__cta">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <h1>Uma base sólida para os seus sonhos</h1>
+          <p class="hero__lead">Veja para onde vai cada centavo, planeje o mês e acompanhe suas metas em um só lugar, sem depender de planilhas manuais.</p>
+          <div class="hero__actions">
+            <a href="login.html" class="btn">Fazer login</a>
+            <a href="#servicos" class="btn btn--ghost">Conhecer os serviços</a>
+          </div>
+        </div>
+
+        <div class="hero__art" role="img" aria-label="Pessoa sorrindo segurando várias notas de dinheiro">
+          <svg viewBox="0 0 480 440" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="240" cy="230" r="196" fill="#0d1a5c"/>
+            <circle cx="240" cy="230" r="150" fill="#122070" opacity=".55"/>
+
+            <path d="M104 440 C104 330 160 270 240 262 C320 270 376 330 376 440 Z" fill="#29b856"/>
+            <path d="M205 264 L240 304 L275 264 Z" fill="#e9f7ee"/>
+            <rect x="222" y="206" width="36" height="46" rx="14" fill="#c98a5e"/>
+
+            <circle cx="240" cy="150" r="58" fill="#d9a074"/>
+            <path d="M180 140 C176 92 214 76 244 78 C282 78 306 100 300 142 C290 116 270 108 244 108 C216 108 192 116 180 140 Z" fill="#2b1b17"/>
+            <circle cx="219" cy="150" r="5" fill="#2b1b17"/>
+            <circle cx="261" cy="150" r="5" fill="#2b1b17"/>
+            <path d="M216 174 Q240 200 264 174" fill="#fff" stroke="#2b1b17" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="206" cy="170" r="8" fill="#e58f7a" opacity=".45"/>
+            <circle cx="274" cy="170" r="8" fill="#e58f7a" opacity=".45"/>
+
+            <g transform="translate(240 332)">
+              <g transform="rotate(-18)">
+                <rect x="-64" y="-34" width="128" height="68" rx="8" fill="#bfe8cd" stroke="#1d7a3c" stroke-width="3"/>
+                <circle r="18" fill="none" stroke="#1d7a3c" stroke-width="3"/>
+                <text y="8" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="24" fill="#1d7a3c">R$</text>
+              </g>
+              <g transform="rotate(0)">
+                <rect x="-64" y="-34" width="128" height="68" rx="8" fill="#d6f2e0" stroke="#1d7a3c" stroke-width="3"/>
+                <circle r="18" fill="none" stroke="#1d7a3c" stroke-width="3"/>
+                <text y="8" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="24" fill="#1d7a3c">R$</text>
+              </g>
+              <g transform="rotate(18)">
+                <rect x="-64" y="-34" width="128" height="68" rx="8" fill="#e8f9ee" stroke="#1d7a3c" stroke-width="3"/>
+                <circle r="18" fill="none" stroke="#1d7a3c" stroke-width="3"/>
+                <text y="8" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="24" fill="#1d7a3c">R$</text>
+              </g>
+            </g>
+
+            <path d="M126 410 C122 360 150 340 196 350" fill="none" stroke="#2a9843" stroke-width="38" stroke-linecap="round"/>
+            <path d="M354 410 C358 360 330 340 284 350" fill="none" stroke="#2a9843" stroke-width="38" stroke-linecap="round"/>
+            <circle cx="198" cy="350" r="19" fill="#d9a074"/>
+            <circle cx="282" cy="350" r="19" fill="#d9a074"/>
+
+            <g class="coin coin--a"><circle cx="96" cy="130" r="26" fill="#f5c542"/><circle cx="96" cy="130" r="19" fill="none" stroke="#d99f12" stroke-width="3"/><text x="96" y="139" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="24" fill="#b07a00">$</text></g>
+            <g class="coin coin--b"><circle cx="396" cy="96" r="20" fill="#f5c542"/><circle cx="396" cy="96" r="14" fill="none" stroke="#d99f12" stroke-width="3"/><text x="396" y="104" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="19" fill="#b07a00">$</text></g>
+            <g class="coin coin--c"><circle cx="410" cy="250" r="26" fill="#f5c542"/><circle cx="410" cy="250" r="19" fill="none" stroke="#d99f12" stroke-width="3"/><text x="410" y="259" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="24" fill="#b07a00">$</text></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="wrap about">
+        <div class="about__intro">
+          <h2>Finanças organizadas, decisões mais claras</h2>
+          <p>Manter as finanças em ordem é um dos maiores desafios tanto para pessoas quanto para empresas em crescimento. A Belicash nasceu para simplificar esse processo e transformar números complexos em decisões claras.</p>
+          <p>Com uma abordagem moderna e intuitiva, o gerenciamento financeiro deixa de ser uma obrigação estressante e passa a apoiar a sua tranquilidade e o seu crescimento.</p>
+        </div>
+
+        <ul class="topics">
+          <li class="topic">
+            <span class="topic__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <div>
+              <h3>Visão total do seu dinheiro</h3>
+              <p>Saiba para onde vai cada centavo e enxergue entradas e saídas sem precisar montar relatórios.</p>
+            </div>
+          </li>
+          <li class="topic">
+            <span class="topic__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+            </span>
+            <div>
+              <h3>Menos burocracia, menos planilha</h3>
+              <p>O objetivo é eliminar a burocracia das planilhas manuais e deixar o controle mais simples.</p>
+            </div>
+          </li>
+          <li class="topic">
+            <span class="topic__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+            </span>
+            <div>
+              <h3>Planejamento e crescimento</h3>
+              <p>Organize suas contas, preveja cenários e acompanhe suas metas com segurança e praticidade.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="servicos">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>O que a Belicash oferece</h2>
+          <p>Ferramentas para acompanhar o presente, planejar o mês e chegar mais perto dos seus objetivos.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+            </span>
+            <h3>Controle de fluxo de caixa</h3>
+            <p>Registre o que entra e o que sai e acompanhe o saldo ao longo do tempo, para nunca ser pego de surpresa.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9v9h9Z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15Z"/></svg>
+            </span>
+            <h3>Planejamento de orçamento</h3>
+            <p>Defina quanto pretende gastar em cada área e compare o planejado com o que realmente aconteceu.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>
+            </span>
+            <h3>Acompanhamento de metas</h3>
+            <p>Transforme sonhos em metas com valor e prazo e veja o quanto falta para chegar lá.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <p>BeliCash &copy; <span id="ano">2026</span> - Todos os direitos reservados.</p>
+      <p>Organize seu dinheiro, planeje seu futuro.</p>
+    </div>
+  </footer>
+
+  <script src="Bryan/landing.js"></script>
+</body>
+</html>
