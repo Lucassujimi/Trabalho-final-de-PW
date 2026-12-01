@@ -1,6 +1,6 @@
 Contribuições para o trabalho de PW - Belicash:
 
-	-Isadora: foi uma peça de liderança, contribuindo na organização e analisando cada etapa do projeto com cautela, auxiliando em todas as partes. Ademais, foi quem também fez o esquema de cores e estruturação do CSS da página, embelezando e organizando as informações de forma impecável.
-	-Enzo Yudi: Enzo foi quem estruturou o HTML da página inicial e aba de login. teve papel nas escolhas gerais do grupo, e esteve presente em todo momento do processo.
-	-Lucas Lourenço: Contruibuiu organizando e criando a maior parte do JavaScript, fazendo manipulação de DOM, funções e etc. contribuiu nas escolhas gerais do grupo e auxiliou os integrantes do mesmo em outros setores como HTML e CSS em participações pontuais. 
-	-Bryan Lavieri: Fez a estruturação da página de landing do projeto, em todos os seus fatores.
+	-Isadora: foi escolhida por todos do grupo como líder, contribuindo na organização e analisando cada etapa do projeto com cautela, auxiliando em todas as partes. Ademais, foi quem também fez o esquema de cores e estruturação do CSS da página, embelezando e organizando as informações de forma impecável.
+	-Enzo Yudi: Enzo foi quem estruturou o HTML da página de início e aba de login. Teve papel nas escolhas gerais do grupo, e esteve presente em todo momento do processo.
+	-Lucas Lourenço: Contruibuiu organizando e criando a maior parte do JavaScript, fazendo manipulação de DOM, funções e etc. Contribuiu nas escolhas gerais do grupo, dando sua opnião sobre a parte visual do site quando solicitada e auxiliou os integrantes do grupo em outros setores como HTML e CSS em participações pontuais. 
+	-Bryan Lavieri: Fez a estruturação da página de landing do projeto, em todos os seus fatores (HTML, CSS e JavaScript).
